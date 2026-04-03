@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>URL Security Checker</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            text-align: center;
+            padding-top: 100px;
+        }
+
+        .box {
+            background: white;
+            color: black;
+            width: 350px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.3);
+        }
+
+        input {
+            width: 90%;
+            padding: 10px;
+            margin: 10px;
+        }
+
+        button {
+            padding: 10px 20px;
+            background: #2a5298;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        .safe { color: green; }
+        .unsafe { color: red; }
+        .warning { color: orange; }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <h2>🔐 URL Security Checker</h2>
+
+        <form method="POST">
+            <input type="text" name="url" placeholder="Enter Short URL" required>
+            <br>
+            <button type="submit">Check</button>
+        </form>
+
+        <h3 class="{{ status }}">{{ result }}</h3>
+        <p>{{ expanded }}</p>
+    </div>
+</body>
+</html>
